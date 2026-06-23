@@ -1,0 +1,1982 @@
+{
+    "version": 1,
+    "generatedAt": "2026-06-22T02:08:16+00:00",
+    "description": "自动合并 HKO 分钟级 + 天文历秒级锚点",
+    "count": 219,
+    "anchors": [
+        {
+            "source": "PMO",
+            "name": "立春",
+            "datetime": "1984-02-04 23:18:44",
+            "toleranceSeconds": 2,
+            "year": 1984,
+            "month": 2,
+            "note": "1984 立春",
+            "libraryValue": "1984-02-04 23:18:44"
+        },
+        {
+            "source": "PMO",
+            "name": "小满",
+            "datetime": "1986-05-21 16:27:55",
+            "toleranceSeconds": 2,
+            "year": 1986,
+            "month": 5,
+            "note": "1986 小满",
+            "libraryValue": "1986-05-21 16:27:55"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2019-01-05 23:39:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 1,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2019-01-20 17:00:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 1,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2019-02-04 11:14:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 2,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2019-02-19 07:04:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 2,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2019-03-06 05:10:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 3,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2019-03-21 05:58:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 3,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2019-04-05 09:51:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 4,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2019-04-20 16:55:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 4,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2019-05-06 03:03:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 5,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2019-05-21 15:59:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 5,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2019-06-06 07:06:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 6,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2019-06-21 23:54:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 6,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2019-07-07 17:21:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 7,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2019-07-23 10:50:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 7,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2019-08-08 03:13:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 8,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2019-08-23 18:02:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 8,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2019-09-08 06:17:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 9,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2019-09-23 15:50:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 9,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2019-10-08 22:06:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 10,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2019-10-24 01:20:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 10,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2019-11-08 01:24:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 11,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2019-11-22 22:59:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 11,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2019-12-07 18:18:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 12,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2019-12-22 12:19:00",
+            "toleranceSeconds": 60,
+            "year": 2019,
+            "month": 12,
+            "note": "HKO XML 2019"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2020-01-06 05:30:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 1,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2020-01-20 22:55:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 1,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2020-02-04 17:03:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 2,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2020-02-19 12:57:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 2,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2020-03-05 10:57:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 3,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2020-03-20 11:50:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 3,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2020-04-04 15:38:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 4,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2020-04-19 22:45:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 4,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2020-05-05 08:51:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 5,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2020-05-20 21:49:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 5,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2020-06-05 12:58:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 6,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2020-06-21 05:44:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 6,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2020-07-06 23:14:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 7,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2020-07-22 16:37:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 7,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2020-08-07 09:06:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 8,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2020-08-22 23:45:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 8,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2020-09-07 12:08:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 9,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2020-09-22 21:31:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 9,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2020-10-08 03:55:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 10,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2020-10-23 07:00:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 10,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2020-11-07 07:14:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 11,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2020-11-22 04:40:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 11,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2020-12-07 00:09:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 12,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2020-12-21 18:02:00",
+            "toleranceSeconds": 60,
+            "year": 2020,
+            "month": 12,
+            "note": "HKO XML 2020"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2021-01-05 11:23:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 1,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2021-01-20 04:40:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 1,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2021-02-03 22:59:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 2,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2021-02-18 18:44:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 2,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2021-03-05 16:54:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 3,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2021-03-20 17:37:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 3,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2021-04-04 21:35:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 4,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2021-04-20 04:33:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 4,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2021-05-05 14:47:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 5,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2021-05-21 03:37:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 5,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2021-06-05 18:52:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 6,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2021-06-21 11:32:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 6,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2021-07-07 05:05:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 7,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2021-07-22 22:26:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 7,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2021-08-07 14:54:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 8,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2021-08-23 05:35:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 8,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2021-09-07 17:53:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 9,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2021-09-23 03:21:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 9,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2021-10-08 09:39:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 10,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2021-10-23 12:51:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 10,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2021-11-07 12:59:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 11,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2021-11-22 10:34:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 11,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2021-12-07 05:57:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 12,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2021-12-21 23:59:00",
+            "toleranceSeconds": 60,
+            "year": 2021,
+            "month": 12,
+            "note": "HKO XML 2021"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2022-01-05 17:14:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 1,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2022-01-20 10:39:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 1,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2022-02-04 04:51:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 2,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2022-02-19 00:43:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 2,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2022-03-05 22:44:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 3,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2022-03-20 23:33:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 3,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2022-04-05 03:20:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 4,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2022-04-20 10:24:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 4,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2022-05-05 20:26:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 5,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2022-05-21 09:23:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 5,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2022-06-06 00:26:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 6,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2022-06-21 17:14:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 6,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2022-07-07 10:38:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 7,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2022-07-23 04:07:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 7,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2022-08-07 20:29:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 8,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2022-08-23 11:16:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 8,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2022-09-07 23:32:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 9,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2022-09-23 09:04:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 9,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2022-10-08 15:22:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 10,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2022-10-23 18:36:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 10,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2022-11-07 18:45:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 11,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2022-11-22 16:20:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 11,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2022-12-07 11:46:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 12,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2022-12-22 05:48:00",
+            "toleranceSeconds": 60,
+            "year": 2022,
+            "month": 12,
+            "note": "HKO XML 2022"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2023-01-05 23:05:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 1,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2023-01-20 16:30:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 1,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2023-02-04 10:43:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 2,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2023-02-19 06:34:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 2,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2023-03-06 04:36:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 3,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2023-03-21 05:24:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 3,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2023-04-05 09:13:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 4,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2023-04-20 16:14:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 4,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2023-05-06 02:19:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 5,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2023-05-21 15:09:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 5,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2023-06-06 06:18:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 6,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2023-06-21 22:58:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 6,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2023-07-07 16:31:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 7,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2023-07-23 09:50:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 7,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2023-08-08 02:23:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 8,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2023-08-23 17:01:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 8,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2023-09-08 05:27:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 9,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2023-09-23 14:50:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 9,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2023-10-08 21:16:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 10,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2023-10-24 00:21:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 10,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2023-11-08 00:36:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 11,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2023-11-22 22:03:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 11,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2023-12-07 17:33:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 12,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2023-12-22 11:27:00",
+            "toleranceSeconds": 60,
+            "year": 2023,
+            "month": 12,
+            "note": "HKO XML 2023"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2024-01-06 04:49:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 1,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2024-01-20 22:07:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 1,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2024-02-04 16:27:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 2,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "PMO",
+            "name": "立春",
+            "datetime": "2024-02-04 16:27:07",
+            "toleranceSeconds": 15,
+            "year": 2024,
+            "month": 2,
+            "note": "2024 立春",
+            "libraryValue": "2024-02-04 16:26:53"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2024-02-19 12:13:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 2,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2024-03-05 10:23:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 3,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2024-03-20 11:06:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 3,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2024-04-04 15:02:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 4,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2024-04-19 22:00:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 4,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2024-05-05 08:10:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 5,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2024-05-20 21:00:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 5,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2024-06-05 12:10:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 6,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2024-06-21 04:51:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 6,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2024-07-06 22:20:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 7,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2024-07-22 15:44:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 7,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2024-08-07 08:09:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 8,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2024-08-22 22:55:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 8,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2024-09-07 11:11:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 9,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2024-09-22 20:44:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 9,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2024-10-08 03:00:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 10,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2024-10-23 06:15:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 10,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2024-11-07 06:20:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 11,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2024-11-22 03:56:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 11,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2024-12-06 23:17:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 12,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2024-12-21 17:21:00",
+            "toleranceSeconds": 60,
+            "year": 2024,
+            "month": 12,
+            "note": "HKO XML 2024"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2025-01-05 10:33:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 1,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2025-01-20 04:00:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 1,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2025-02-03 22:10:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 2,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2025-02-18 18:07:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 2,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2025-03-05 16:07:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 3,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2025-03-20 17:01:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 3,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2025-04-04 20:49:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 4,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2025-04-20 03:56:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 4,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2025-05-05 13:57:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 5,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2025-05-21 02:55:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 5,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2025-06-05 17:57:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 6,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2025-06-21 10:42:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 6,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2025-07-07 04:05:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 7,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2025-07-22 21:29:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 7,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2025-08-07 13:52:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 8,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2025-08-23 04:34:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 8,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2025-09-07 16:52:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 9,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2025-09-23 02:19:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 9,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2025-10-08 08:41:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 10,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2025-10-23 11:51:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 10,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2025-11-07 12:04:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 11,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2025-11-22 09:36:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 11,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2025-12-07 05:05:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 12,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2025-12-21 23:03:00",
+            "toleranceSeconds": 60,
+            "year": 2025,
+            "month": 12,
+            "note": "HKO XML 2025"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2026-01-05 16:23:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 1,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2026-01-20 09:45:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 1,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2026-02-04 04:02:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 2,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2026-02-18 23:52:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 2,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2026-03-05 21:59:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 3,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2026-03-20 22:46:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 3,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2026-04-05 02:40:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 4,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2026-04-20 09:39:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 4,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2026-05-05 19:49:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 5,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2026-05-21 08:37:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 5,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2026-06-05 23:48:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 6,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2026-06-21 16:25:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 6,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2026-07-07 09:57:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 7,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2026-07-23 03:13:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 7,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2026-08-07 19:43:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 8,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2026-08-23 10:19:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 8,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2026-09-07 22:41:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 9,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2026-09-23 08:05:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 9,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2026-10-08 14:29:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 10,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2026-10-23 17:38:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 10,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2026-11-07 17:52:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 11,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2026-11-22 15:23:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 11,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2026-12-07 10:53:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 12,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2026-12-22 04:50:00",
+            "toleranceSeconds": 60,
+            "year": 2026,
+            "month": 12,
+            "note": "HKO XML 2026"
+        },
+        {
+            "source": "HKO",
+            "name": "小寒",
+            "datetime": "2027-01-05 22:10:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 1,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "大寒",
+            "datetime": "2027-01-20 15:30:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 1,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "立春",
+            "datetime": "2027-02-04 09:46:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 2,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "雨水",
+            "datetime": "2027-02-19 05:33:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 2,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "惊蛰",
+            "datetime": "2027-03-06 03:40:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 3,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "春分",
+            "datetime": "2027-03-21 04:25:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 3,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "清明",
+            "datetime": "2027-04-05 08:17:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 4,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "谷雨",
+            "datetime": "2027-04-20 15:18:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 4,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "立夏",
+            "datetime": "2027-05-06 01:25:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 5,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "小满",
+            "datetime": "2027-05-21 14:18:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 5,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "芒种",
+            "datetime": "2027-06-06 05:26:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 6,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "夏至",
+            "datetime": "2027-06-21 22:11:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 6,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "小暑",
+            "datetime": "2027-07-07 15:37:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 7,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "大暑",
+            "datetime": "2027-07-23 09:05:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 7,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "立秋",
+            "datetime": "2027-08-08 01:27:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 8,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "处暑",
+            "datetime": "2027-08-23 16:14:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 8,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "白露",
+            "datetime": "2027-09-08 04:28:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 9,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "秋分",
+            "datetime": "2027-09-23 14:02:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 9,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "寒露",
+            "datetime": "2027-10-08 20:17:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 10,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "霜降",
+            "datetime": "2027-10-23 23:33:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 10,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "立冬",
+            "datetime": "2027-11-07 23:39:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 11,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "小雪",
+            "datetime": "2027-11-22 21:16:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 11,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "大雪",
+            "datetime": "2027-12-07 16:38:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 12,
+            "note": "HKO XML 2027"
+        },
+        {
+            "source": "HKO",
+            "name": "冬至",
+            "datetime": "2027-12-22 10:42:00",
+            "toleranceSeconds": 60,
+            "year": 2027,
+            "month": 12,
+            "note": "HKO XML 2027"
+        }
+    ]
+}

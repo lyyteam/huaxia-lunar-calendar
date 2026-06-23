@@ -1,0 +1,59 @@
+{
+  "name": "lyyteam/huaxia-lunar-calendar",
+  "description": "面向 PHP 8 的专业中国历法库：公历/农历/佛历/道历、24 节气（寿星天文历秒级）、四柱八字、大运流年、真太阳时与法定假日，零框架依赖，适用于 ThinkPHP/Laravel/任意 PHP 项目",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "calendar",
+    "lunar",
+    "chinese-calendar",
+    "chinese-lunar",
+    "bazi",
+    "八字",
+    "四柱",
+    "农历",
+    "节气",
+    "jieqi",
+    "eight-char",
+    "solar-term",
+    "true-solar-time",
+    "framework-agnostic",
+    "lyyteam"
+  ],
+  "authors": [
+    {
+      "name": "logan",
+      "email": "735890033@qq.com"
+    }
+  ],
+  "homepage": "https://github.com/lyyteam/huaxia-lunar-calendar",
+  "support": {
+    "issues": "https://github.com/lyyteam/huaxia-lunar-calendar/issues",
+    "source": "https://github.com/lyyteam/huaxia-lunar-calendar"
+  },
+  "require": {
+    "php": ">=8.0",
+    "ext-mbstring": "*",
+    "ext-simplexml": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Lyyteam\\HuaxiaLunar\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Lyyteam\\HuaxiaLunar\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php",
+    "check": "composer validate --strict"
+  },
+  "config": {
+    "sort-packages": true,
+    "preferred-install": "dist"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

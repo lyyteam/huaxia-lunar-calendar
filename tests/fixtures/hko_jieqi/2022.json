@@ -1,0 +1,225 @@
+{
+    "source": "HKO",
+    "url": "https:\/\/www.hko.gov.hk\/tc\/gts\/astronomy\/data\/files\/24SolarTerms_2022.xml",
+    "year": 2022,
+    "syncedAt": "2026-06-22T02:02:13+00:00",
+    "precision": "minute",
+    "terms": [
+        {
+            "name": "小寒",
+            "datetime": "2022-01-05 17:14:00",
+            "year": 2022,
+            "month": 1,
+            "day": 5,
+            "hour": 17,
+            "minute": 14
+        },
+        {
+            "name": "大寒",
+            "datetime": "2022-01-20 10:39:00",
+            "year": 2022,
+            "month": 1,
+            "day": 20,
+            "hour": 10,
+            "minute": 39
+        },
+        {
+            "name": "立春",
+            "datetime": "2022-02-04 04:51:00",
+            "year": 2022,
+            "month": 2,
+            "day": 4,
+            "hour": 4,
+            "minute": 51
+        },
+        {
+            "name": "雨水",
+            "datetime": "2022-02-19 00:43:00",
+            "year": 2022,
+            "month": 2,
+            "day": 19,
+            "hour": 0,
+            "minute": 43
+        },
+        {
+            "name": "惊蛰",
+            "datetime": "2022-03-05 22:44:00",
+            "year": 2022,
+            "month": 3,
+            "day": 5,
+            "hour": 22,
+            "minute": 44
+        },
+        {
+            "name": "春分",
+            "datetime": "2022-03-20 23:33:00",
+            "year": 2022,
+            "month": 3,
+            "day": 20,
+            "hour": 23,
+            "minute": 33
+        },
+        {
+            "name": "清明",
+            "datetime": "2022-04-05 03:20:00",
+            "year": 2022,
+            "month": 4,
+            "day": 5,
+            "hour": 3,
+            "minute": 20
+        },
+        {
+            "name": "谷雨",
+            "datetime": "2022-04-20 10:24:00",
+            "year": 2022,
+            "month": 4,
+            "day": 20,
+            "hour": 10,
+            "minute": 24
+        },
+        {
+            "name": "立夏",
+            "datetime": "2022-05-05 20:26:00",
+            "year": 2022,
+            "month": 5,
+            "day": 5,
+            "hour": 20,
+            "minute": 26
+        },
+        {
+            "name": "小满",
+            "datetime": "2022-05-21 09:23:00",
+            "year": 2022,
+            "month": 5,
+            "day": 21,
+            "hour": 9,
+            "minute": 23
+        },
+        {
+            "name": "芒种",
+            "datetime": "2022-06-06 00:26:00",
+            "year": 2022,
+            "month": 6,
+            "day": 6,
+            "hour": 0,
+            "minute": 26
+        },
+        {
+            "name": "夏至",
+            "datetime": "2022-06-21 17:14:00",
+            "year": 2022,
+            "month": 6,
+            "day": 21,
+            "hour": 17,
+            "minute": 14
+        },
+        {
+            "name": "小暑",
+            "datetime": "2022-07-07 10:38:00",
+            "year": 2022,
+            "month": 7,
+            "day": 7,
+            "hour": 10,
+            "minute": 38
+        },
+        {
+            "name": "大暑",
+            "datetime": "2022-07-23 04:07:00",
+            "year": 2022,
+            "month": 7,
+            "day": 23,
+            "hour": 4,
+            "minute": 7
+        },
+        {
+            "name": "立秋",
+            "datetime": "2022-08-07 20:29:00",
+            "year": 2022,
+            "month": 8,
+            "day": 7,
+            "hour": 20,
+            "minute": 29
+        },
+        {
+            "name": "处暑",
+            "datetime": "2022-08-23 11:16:00",
+            "year": 2022,
+            "month": 8,
+            "day": 23,
+            "hour": 11,
+            "minute": 16
+        },
+        {
+            "name": "白露",
+            "datetime": "2022-09-07 23:32:00",
+            "year": 2022,
+            "month": 9,
+            "day": 7,
+            "hour": 23,
+            "minute": 32
+        },
+        {
+            "name": "秋分",
+            "datetime": "2022-09-23 09:04:00",
+            "year": 2022,
+            "month": 9,
+            "day": 23,
+            "hour": 9,
+            "minute": 4
+        },
+        {
+            "name": "寒露",
+            "datetime": "2022-10-08 15:22:00",
+            "year": 2022,
+            "month": 10,
+            "day": 8,
+            "hour": 15,
+            "minute": 22
+        },
+        {
+            "name": "霜降",
+            "datetime": "2022-10-23 18:36:00",
+            "year": 2022,
+            "month": 10,
+            "day": 23,
+            "hour": 18,
+            "minute": 36
+        },
+        {
+            "name": "立冬",
+            "datetime": "2022-11-07 18:45:00",
+            "year": 2022,
+            "month": 11,
+            "day": 7,
+            "hour": 18,
+            "minute": 45
+        },
+        {
+            "name": "小雪",
+            "datetime": "2022-11-22 16:20:00",
+            "year": 2022,
+            "month": 11,
+            "day": 22,
+            "hour": 16,
+            "minute": 20
+        },
+        {
+            "name": "大雪",
+            "datetime": "2022-12-07 11:46:00",
+            "year": 2022,
+            "month": 12,
+            "day": 7,
+            "hour": 11,
+            "minute": 46
+        },
+        {
+            "name": "冬至",
+            "datetime": "2022-12-22 05:48:00",
+            "year": 2022,
+            "month": 12,
+            "day": 22,
+            "hour": 5,
+            "minute": 48
+        }
+    ]
+}

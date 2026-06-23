@@ -1,0 +1,225 @@
+{
+    "source": "HKO",
+    "url": "https:\/\/www.hko.gov.hk\/tc\/gts\/astronomy\/data\/files\/24SolarTerms_2021.xml",
+    "year": 2021,
+    "syncedAt": "2026-06-22T02:02:12+00:00",
+    "precision": "minute",
+    "terms": [
+        {
+            "name": "小寒",
+            "datetime": "2021-01-05 11:23:00",
+            "year": 2021,
+            "month": 1,
+            "day": 5,
+            "hour": 11,
+            "minute": 23
+        },
+        {
+            "name": "大寒",
+            "datetime": "2021-01-20 04:40:00",
+            "year": 2021,
+            "month": 1,
+            "day": 20,
+            "hour": 4,
+            "minute": 40
+        },
+        {
+            "name": "立春",
+            "datetime": "2021-02-03 22:59:00",
+            "year": 2021,
+            "month": 2,
+            "day": 3,
+            "hour": 22,
+            "minute": 59
+        },
+        {
+            "name": "雨水",
+            "datetime": "2021-02-18 18:44:00",
+            "year": 2021,
+            "month": 2,
+            "day": 18,
+            "hour": 18,
+            "minute": 44
+        },
+        {
+            "name": "惊蛰",
+            "datetime": "2021-03-05 16:54:00",
+            "year": 2021,
+            "month": 3,
+            "day": 5,
+            "hour": 16,
+            "minute": 54
+        },
+        {
+            "name": "春分",
+            "datetime": "2021-03-20 17:37:00",
+            "year": 2021,
+            "month": 3,
+            "day": 20,
+            "hour": 17,
+            "minute": 37
+        },
+        {
+            "name": "清明",
+            "datetime": "2021-04-04 21:35:00",
+            "year": 2021,
+            "month": 4,
+            "day": 4,
+            "hour": 21,
+            "minute": 35
+        },
+        {
+            "name": "谷雨",
+            "datetime": "2021-04-20 04:33:00",
+            "year": 2021,
+            "month": 4,
+            "day": 20,
+            "hour": 4,
+            "minute": 33
+        },
+        {
+            "name": "立夏",
+            "datetime": "2021-05-05 14:47:00",
+            "year": 2021,
+            "month": 5,
+            "day": 5,
+            "hour": 14,
+            "minute": 47
+        },
+        {
+            "name": "小满",
+            "datetime": "2021-05-21 03:37:00",
+            "year": 2021,
+            "month": 5,
+            "day": 21,
+            "hour": 3,
+            "minute": 37
+        },
+        {
+            "name": "芒种",
+            "datetime": "2021-06-05 18:52:00",
+            "year": 2021,
+            "month": 6,
+            "day": 5,
+            "hour": 18,
+            "minute": 52
+        },
+        {
+            "name": "夏至",
+            "datetime": "2021-06-21 11:32:00",
+            "year": 2021,
+            "month": 6,
+            "day": 21,
+            "hour": 11,
+            "minute": 32
+        },
+        {
+            "name": "小暑",
+            "datetime": "2021-07-07 05:05:00",
+            "year": 2021,
+            "month": 7,
+            "day": 7,
+            "hour": 5,
+            "minute": 5
+        },
+        {
+            "name": "大暑",
+            "datetime": "2021-07-22 22:26:00",
+            "year": 2021,
+            "month": 7,
+            "day": 22,
+            "hour": 22,
+            "minute": 26
+        },
+        {
+            "name": "立秋",
+            "datetime": "2021-08-07 14:54:00",
+            "year": 2021,
+            "month": 8,
+            "day": 7,
+            "hour": 14,
+            "minute": 54
+        },
+        {
+            "name": "处暑",
+            "datetime": "2021-08-23 05:35:00",
+            "year": 2021,
+            "month": 8,
+            "day": 23,
+            "hour": 5,
+            "minute": 35
+        },
+        {
+            "name": "白露",
+            "datetime": "2021-09-07 17:53:00",
+            "year": 2021,
+            "month": 9,
+            "day": 7,
+            "hour": 17,
+            "minute": 53
+        },
+        {
+            "name": "秋分",
+            "datetime": "2021-09-23 03:21:00",
+            "year": 2021,
+            "month": 9,
+            "day": 23,
+            "hour": 3,
+            "minute": 21
+        },
+        {
+            "name": "寒露",
+            "datetime": "2021-10-08 09:39:00",
+            "year": 2021,
+            "month": 10,
+            "day": 8,
+            "hour": 9,
+            "minute": 39
+        },
+        {
+            "name": "霜降",
+            "datetime": "2021-10-23 12:51:00",
+            "year": 2021,
+            "month": 10,
+            "day": 23,
+            "hour": 12,
+            "minute": 51
+        },
+        {
+            "name": "立冬",
+            "datetime": "2021-11-07 12:59:00",
+            "year": 2021,
+            "month": 11,
+            "day": 7,
+            "hour": 12,
+            "minute": 59
+        },
+        {
+            "name": "小雪",
+            "datetime": "2021-11-22 10:34:00",
+            "year": 2021,
+            "month": 11,
+            "day": 22,
+            "hour": 10,
+            "minute": 34
+        },
+        {
+            "name": "大雪",
+            "datetime": "2021-12-07 05:57:00",
+            "year": 2021,
+            "month": 12,
+            "day": 7,
+            "hour": 5,
+            "minute": 57
+        },
+        {
+            "name": "冬至",
+            "datetime": "2021-12-21 23:59:00",
+            "year": 2021,
+            "month": 12,
+            "day": 21,
+            "hour": 23,
+            "minute": 59
+        }
+    ]
+}

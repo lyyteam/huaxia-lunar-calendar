@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Packagist 分发包仅含运行时代码
+/.github export-ignore
+/tests export-ignore
+/ACCURACY.md export-ignore
+/CHANGELOG.md export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

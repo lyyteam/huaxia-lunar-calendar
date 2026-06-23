@@ -1,0 +1,225 @@
+{
+    "source": "HKO",
+    "url": "https:\/\/www.hko.gov.hk\/tc\/gts\/astronomy\/data\/files\/24SolarTerms_2019.xml",
+    "year": 2019,
+    "syncedAt": "2026-06-22T02:02:11+00:00",
+    "precision": "minute",
+    "terms": [
+        {
+            "name": "小寒",
+            "datetime": "2019-01-05 23:39:00",
+            "year": 2019,
+            "month": 1,
+            "day": 5,
+            "hour": 23,
+            "minute": 39
+        },
+        {
+            "name": "大寒",
+            "datetime": "2019-01-20 17:00:00",
+            "year": 2019,
+            "month": 1,
+            "day": 20,
+            "hour": 17,
+            "minute": 0
+        },
+        {
+            "name": "立春",
+            "datetime": "2019-02-04 11:14:00",
+            "year": 2019,
+            "month": 2,
+            "day": 4,
+            "hour": 11,
+            "minute": 14
+        },
+        {
+            "name": "雨水",
+            "datetime": "2019-02-19 07:04:00",
+            "year": 2019,
+            "month": 2,
+            "day": 19,
+            "hour": 7,
+            "minute": 4
+        },
+        {
+            "name": "惊蛰",
+            "datetime": "2019-03-06 05:10:00",
+            "year": 2019,
+            "month": 3,
+            "day": 6,
+            "hour": 5,
+            "minute": 10
+        },
+        {
+            "name": "春分",
+            "datetime": "2019-03-21 05:58:00",
+            "year": 2019,
+            "month": 3,
+            "day": 21,
+            "hour": 5,
+            "minute": 58
+        },
+        {
+            "name": "清明",
+            "datetime": "2019-04-05 09:51:00",
+            "year": 2019,
+            "month": 4,
+            "day": 5,
+            "hour": 9,
+            "minute": 51
+        },
+        {
+            "name": "谷雨",
+            "datetime": "2019-04-20 16:55:00",
+            "year": 2019,
+            "month": 4,
+            "day": 20,
+            "hour": 16,
+            "minute": 55
+        },
+        {
+            "name": "立夏",
+            "datetime": "2019-05-06 03:03:00",
+            "year": 2019,
+            "month": 5,
+            "day": 6,
+            "hour": 3,
+            "minute": 3
+        },
+        {
+            "name": "小满",
+            "datetime": "2019-05-21 15:59:00",
+            "year": 2019,
+            "month": 5,
+            "day": 21,
+            "hour": 15,
+            "minute": 59
+        },
+        {
+            "name": "芒种",
+            "datetime": "2019-06-06 07:06:00",
+            "year": 2019,
+            "month": 6,
+            "day": 6,
+            "hour": 7,
+            "minute": 6
+        },
+        {
+            "name": "夏至",
+            "datetime": "2019-06-21 23:54:00",
+            "year": 2019,
+            "month": 6,
+            "day": 21,
+            "hour": 23,
+            "minute": 54
+        },
+        {
+            "name": "小暑",
+            "datetime": "2019-07-07 17:21:00",
+            "year": 2019,
+            "month": 7,
+            "day": 7,
+            "hour": 17,
+            "minute": 21
+        },
+        {
+            "name": "大暑",
+            "datetime": "2019-07-23 10:50:00",
+            "year": 2019,
+            "month": 7,
+            "day": 23,
+            "hour": 10,
+            "minute": 50
+        },
+        {
+            "name": "立秋",
+            "datetime": "2019-08-08 03:13:00",
+            "year": 2019,
+            "month": 8,
+            "day": 8,
+            "hour": 3,
+            "minute": 13
+        },
+        {
+            "name": "处暑",
+            "datetime": "2019-08-23 18:02:00",
+            "year": 2019,
+            "month": 8,
+            "day": 23,
+            "hour": 18,
+            "minute": 2
+        },
+        {
+            "name": "白露",
+            "datetime": "2019-09-08 06:17:00",
+            "year": 2019,
+            "month": 9,
+            "day": 8,
+            "hour": 6,
+            "minute": 17
+        },
+        {
+            "name": "秋分",
+            "datetime": "2019-09-23 15:50:00",
+            "year": 2019,
+            "month": 9,
+            "day": 23,
+            "hour": 15,
+            "minute": 50
+        },
+        {
+            "name": "寒露",
+            "datetime": "2019-10-08 22:06:00",
+            "year": 2019,
+            "month": 10,
+            "day": 8,
+            "hour": 22,
+            "minute": 6
+        },
+        {
+            "name": "霜降",
+            "datetime": "2019-10-24 01:20:00",
+            "year": 2019,
+            "month": 10,
+            "day": 24,
+            "hour": 1,
+            "minute": 20
+        },
+        {
+            "name": "立冬",
+            "datetime": "2019-11-08 01:24:00",
+            "year": 2019,
+            "month": 11,
+            "day": 8,
+            "hour": 1,
+            "minute": 24
+        },
+        {
+            "name": "小雪",
+            "datetime": "2019-11-22 22:59:00",
+            "year": 2019,
+            "month": 11,
+            "day": 22,
+            "hour": 22,
+            "minute": 59
+        },
+        {
+            "name": "大雪",
+            "datetime": "2019-12-07 18:18:00",
+            "year": 2019,
+            "month": 12,
+            "day": 7,
+            "hour": 18,
+            "minute": 18
+        },
+        {
+            "name": "冬至",
+            "datetime": "2019-12-22 12:19:00",
+            "year": 2019,
+            "month": 12,
+            "day": 22,
+            "hour": 12,
+            "minute": 19
+        }
+    ]
+}

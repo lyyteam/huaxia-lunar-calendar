@@ -1,0 +1,225 @@
+{
+    "source": "HKO",
+    "url": "https:\/\/www.hko.gov.hk\/tc\/gts\/astronomy\/data\/files\/24SolarTerms_2025.xml",
+    "year": 2025,
+    "syncedAt": "2026-06-22T02:02:14+00:00",
+    "precision": "minute",
+    "terms": [
+        {
+            "name": "小寒",
+            "datetime": "2025-01-05 10:33:00",
+            "year": 2025,
+            "month": 1,
+            "day": 5,
+            "hour": 10,
+            "minute": 33
+        },
+        {
+            "name": "大寒",
+            "datetime": "2025-01-20 04:00:00",
+            "year": 2025,
+            "month": 1,
+            "day": 20,
+            "hour": 4,
+            "minute": 0
+        },
+        {
+            "name": "立春",
+            "datetime": "2025-02-03 22:10:00",
+            "year": 2025,
+            "month": 2,
+            "day": 3,
+            "hour": 22,
+            "minute": 10
+        },
+        {
+            "name": "雨水",
+            "datetime": "2025-02-18 18:07:00",
+            "year": 2025,
+            "month": 2,
+            "day": 18,
+            "hour": 18,
+            "minute": 7
+        },
+        {
+            "name": "惊蛰",
+            "datetime": "2025-03-05 16:07:00",
+            "year": 2025,
+            "month": 3,
+            "day": 5,
+            "hour": 16,
+            "minute": 7
+        },
+        {
+            "name": "春分",
+            "datetime": "2025-03-20 17:01:00",
+            "year": 2025,
+            "month": 3,
+            "day": 20,
+            "hour": 17,
+            "minute": 1
+        },
+        {
+            "name": "清明",
+            "datetime": "2025-04-04 20:49:00",
+            "year": 2025,
+            "month": 4,
+            "day": 4,
+            "hour": 20,
+            "minute": 49
+        },
+        {
+            "name": "谷雨",
+            "datetime": "2025-04-20 03:56:00",
+            "year": 2025,
+            "month": 4,
+            "day": 20,
+            "hour": 3,
+            "minute": 56
+        },
+        {
+            "name": "立夏",
+            "datetime": "2025-05-05 13:57:00",
+            "year": 2025,
+            "month": 5,
+            "day": 5,
+            "hour": 13,
+            "minute": 57
+        },
+        {
+            "name": "小满",
+            "datetime": "2025-05-21 02:55:00",
+            "year": 2025,
+            "month": 5,
+            "day": 21,
+            "hour": 2,
+            "minute": 55
+        },
+        {
+            "name": "芒种",
+            "datetime": "2025-06-05 17:57:00",
+            "year": 2025,
+            "month": 6,
+            "day": 5,
+            "hour": 17,
+            "minute": 57
+        },
+        {
+            "name": "夏至",
+            "datetime": "2025-06-21 10:42:00",
+            "year": 2025,
+            "month": 6,
+            "day": 21,
+            "hour": 10,
+            "minute": 42
+        },
+        {
+            "name": "小暑",
+            "datetime": "2025-07-07 04:05:00",
+            "year": 2025,
+            "month": 7,
+            "day": 7,
+            "hour": 4,
+            "minute": 5
+        },
+        {
+            "name": "大暑",
+            "datetime": "2025-07-22 21:29:00",
+            "year": 2025,
+            "month": 7,
+            "day": 22,
+            "hour": 21,
+            "minute": 29
+        },
+        {
+            "name": "立秋",
+            "datetime": "2025-08-07 13:52:00",
+            "year": 2025,
+            "month": 8,
+            "day": 7,
+            "hour": 13,
+            "minute": 52
+        },
+        {
+            "name": "处暑",
+            "datetime": "2025-08-23 04:34:00",
+            "year": 2025,
+            "month": 8,
+            "day": 23,
+            "hour": 4,
+            "minute": 34
+        },
+        {
+            "name": "白露",
+            "datetime": "2025-09-07 16:52:00",
+            "year": 2025,
+            "month": 9,
+            "day": 7,
+            "hour": 16,
+            "minute": 52
+        },
+        {
+            "name": "秋分",
+            "datetime": "2025-09-23 02:19:00",
+            "year": 2025,
+            "month": 9,
+            "day": 23,
+            "hour": 2,
+            "minute": 19
+        },
+        {
+            "name": "寒露",
+            "datetime": "2025-10-08 08:41:00",
+            "year": 2025,
+            "month": 10,
+            "day": 8,
+            "hour": 8,
+            "minute": 41
+        },
+        {
+            "name": "霜降",
+            "datetime": "2025-10-23 11:51:00",
+            "year": 2025,
+            "month": 10,
+            "day": 23,
+            "hour": 11,
+            "minute": 51
+        },
+        {
+            "name": "立冬",
+            "datetime": "2025-11-07 12:04:00",
+            "year": 2025,
+            "month": 11,
+            "day": 7,
+            "hour": 12,
+            "minute": 4
+        },
+        {
+            "name": "小雪",
+            "datetime": "2025-11-22 09:36:00",
+            "year": 2025,
+            "month": 11,
+            "day": 22,
+            "hour": 9,
+            "minute": 36
+        },
+        {
+            "name": "大雪",
+            "datetime": "2025-12-07 05:05:00",
+            "year": 2025,
+            "month": 12,
+            "day": 7,
+            "hour": 5,
+            "minute": 5
+        },
+        {
+            "name": "冬至",
+            "datetime": "2025-12-21 23:03:00",
+            "year": 2025,
+            "month": 12,
+            "day": 21,
+            "hour": 23,
+            "minute": 3
+        }
+    ]
+}
